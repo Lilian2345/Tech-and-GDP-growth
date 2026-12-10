@@ -16,9 +16,9 @@ The five technology measures are:
 
 GDP per capita is calculated as real GDP divided by population. Each technology measure is also divided by population before its growth rate is calculated. Annual growth is calculated as:
 
-\[
+$$
 \text{Growth Rate}_t = \left(\frac{X_{t+1}}{X_t} - 1\right) \times 100
-\]
+$$
 
 Data from 2001 are included so that growth for 2000 can be calculated.
 
