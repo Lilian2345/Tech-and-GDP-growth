@@ -13,7 +13,7 @@ local techs elecprod telephone vehicle_car ag_tractor tv // technologies
 *------------------------------------------------------------------------------
 * Part 1: CHAT technology data
 *------------------------------------------------------------------------------
-use country_name year `techs' using "chat.dta" if inrange(year, `first', `end'), clear
+use country_name year `techs' using "data/raw/chat.dta" if inrange(year, `first', `end'), clear
 rename country_name country
 
 * Rename CHAT countries to match PWT names
@@ -43,7 +43,7 @@ save `chat'
 * Part 2: Penn World Table
 *------------------------------------------------------------------------------
 use countrycode country year rgdpna pop hc csh_i csh_g csh_x csh_m ///
-    using "pwt1001.dta" if inrange(year, `first', `end'), clear
+    using "data/raw/pwt1001.dta" if inrange(year, `first', `end'), clear
 replace country = regexr(country, " \(.*\)", "")
 
 gen gdppc = rgdpna / pop        // GDP per capita
@@ -76,7 +76,7 @@ keep if inrange(year, `first', `last')
 
 summarize g_*
 
-save "panel_clean.dta", replace
+save "data/processed/panel_clean.dta", replace
 
 
 *------------------------------------------------------------------------------
