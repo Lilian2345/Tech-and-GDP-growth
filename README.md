@@ -47,18 +47,17 @@ The Stata do-file standardizes country names before merging the datasets by coun
 | `README.md` | Describes the project, data sources, and repository contents. |
 | `dataexercise3.do` | Stata do-file that imports and cleans the datasets, calculates growth rates, produces comparisons and graphs, and runs the regression. |
 | `dataexercise3.txt` | Stata log file containing the commands and output from the analysis. |
-| `pwt1001.dta` | Raw Penn World Table 10.01 dataset. |
-| `chat.dta` | Raw CHAT technology dataset. |
-| `Memo.pdf` | Final memo describing the research question, data, empirical strategy, results, and conclusions. |
-| `panel_clean.dta` | Cleaned country-year panel dataset produced by the do-file. |
+| `data/raw/pwt1001.dta` | Raw Penn World Table 10.01 dataset. |
+| `data/raw/chat.dta` | Raw CHAT technology dataset. |
+| `data/processed/panel_clean.dta` | Cleaned country-year panel dataset produced by the do-file. |
 | `fig_gdp_growth.pdf` | Graph comparing population-weighted GDP per capita growth between developed and non-developed countries. |
+| `Memo.pdf` | Final memo describing the research question, data, empirical strategy, results, and conclusions. |
 
 ## How to Reproduce the Analysis
 
-1. Download the PWT 10.01 and CHAT datasets from the links above, if they are not already included in the repository.
-2. Place `pwt1001.dta`, `chat.dta`, and `dataexercise3.do` in the same working directory.
-3. Open Stata and set the working directory to that folder.
-4. Run the entire `dataexercise3.do` file.
+1. Download or clone the repository.
+2. Open Stata and set the working directory to the main Tech-and-GDP-growth folder.
+3. Open and run dataexercise3.do.
 
 The do-file uses the raw datasets to create the cleaned panel dataset, calculate summary statistics and population-weighted averages, export the GDP growth graph, and estimate the fixed-effects regression. The log file records the Stata commands and results.
 
