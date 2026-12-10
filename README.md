@@ -62,8 +62,6 @@ The Stata do-file standardizes country names before merging the datasets by coun
 
 The do-file uses the raw datasets to create the cleaned panel dataset, calculate summary statistics and population-weighted averages, export the GDP growth graph, and estimate the fixed-effects regression. The log file records the Stata commands and results.
 
-**Note:** The do-file should use relative file paths or a working-directory setting rather than a computer-specific absolute path so the analysis can run on another computer.
-
 ## Main Outputs
 
 The analysis produces:
