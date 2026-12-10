@@ -1,6 +1,5 @@
 clear
 cap log close
-cd "C:\Users\lcwalk3r\Box\Econ 388\Data Exercise 3"
 log using dataexercise3.txt, text replace
 
 * Year 2001 is loaded so that growth for 2000 can be calculated
